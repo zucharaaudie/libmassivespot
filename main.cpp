@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 void reverse_digits() {
     int n = 12345;
     int reversed = 0;
@@ -38,7 +32,6 @@ extern "C" void prime_thicket();
 extern "C" void mellow_cove();
 
 int main() {
-    half_value();
     reverse_digits();
     count_zeros();
     integer_sqrt();
@@ -46,5 +39,6 @@ int main() {
     brisk_compass();
     prime_thicket();
     mellow_cove();
+    return frost_signal();
     return frost_signal();
 }
